@@ -1,0 +1,76 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Thibault Gateau": {},
+    "Gautier Durantin": {},
+    "Francois Lancelot": {},
+    "Sebastien Scannella": {},
+    "Frederic Dehais": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.1371/journal.pone.0121279.s001",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0121279",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001486",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001486",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Real-Time State Estimation in a Flight Simulator Using fNIRS",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "19.47 MB (20 files)"
+  ],
+  "formats": [
+    ".html",
+    ".json",
+    ".md",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "Raw continuous-wave fNIRS recordings from 19 participants performing a working-memory task in a flight simulator, acquired to support real-time estimation of cognitive state. Each participant contributed one recording of about 28 to 31 minutes, collected with a 16-channel forehead fNIRS device at about 2 Hz and converted to SNIRF. The data derive from the PLOS ONE S1 Dataset supporting Gateau et al. (2015).",
+  "methods_description": "Data were recorded with a 16-channel continuous-wave fNIRS system (fNIR100, Biopac; COBI Studio acquisition) using 730 nm and 850 nm wavelengths, an optode separation of about 25 mm, and a sampling rate of about 2 Hz. Participants performed a working-memory task in a flight simulator. Raw COBI Studio .nir files were converted to SNIRF as continuous-wave amplitude data without signal processing.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "flight simulator"
+    },
+    {
+      "term": "working memory"
+    },
+    {
+      "term": "mental workload"
+    },
+    {
+      "term": "real-time state estimation"
+    }
+  ],
+  "source_hash": "14ab52d913db908cc423012ae420f26764df9bc92975465ca3fae899133111f7"
+}
