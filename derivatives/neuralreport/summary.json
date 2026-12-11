@@ -1,0 +1,8 @@
+{
+  "qc_passed": true,
+  "dataset_title": "Real-Time State Estimation in a Flight Simulator Using fNIRS",
+  "modality": "nirs",
+  "n_subjects": 19,
+  "n_recordings": 19,
+  "recording_hours": 9.136413
+}
