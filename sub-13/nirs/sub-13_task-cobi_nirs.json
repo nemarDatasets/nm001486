@@ -1,0 +1,12 @@
+{
+  "TaskName": "cobi",
+  "SamplingFrequency": 2.00401,
+  "NIRSChannelCount": 32,
+  "NIRSSourceOptodeCount": 16,
+  "NIRSDetectorOptodeCount": 16,
+  "RecordingDuration": 1789.91,
+  "RecordingType": "continuous",
+  "Manufacturer": "fNIR Devices",
+  "ManufacturersModelName": "fnirUSB COBI",
+  "SNIRFContainerNotes": "Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered."
+}

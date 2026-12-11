@@ -1,0 +1,5 @@
+{
+  "NIRSCoordinateSystem": "Other",
+  "NIRSCoordinateUnits": "n/a",
+  "NIRSCoordinateSystemDescription": "The source files store no optode positions or emitter-detector pairing; optodes.tsv coordinates are n/a and S<k>/D<k> are placeholder labels for device channel <k> (1-16)."
+}

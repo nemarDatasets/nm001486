@@ -1,0 +1,29 @@
+{
+  "Name": "Real-Time State Estimation in a Flight Simulator Using fNIRS",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Thibault Gateau",
+    "Gautier Durantin",
+    "Francois Lancelot",
+    "Sebastien Scannella",
+    "Frederic Dehais"
+  ],
+  "EthicsApprovals": [
+    "This work was approved by the Inserm Committee of Ethics Evaluation (Comité d'Evaluation Ethique de l'Inserm-CEEI/IRB00003888). (Gateau et al. 2015, PLOS ONE, doi:10.1371/journal.pone.0121279, Methods; Europe PMC PMC4376943)"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1371/journal.pone.0121279.s001",
+    "https://doi.org/10.1371/journal.pone.0121279"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://plos.figshare.com/articles/dataset/_Real_Time_State_Estimation_in_a_Flight_Simulator_Using_fNIRS_/1358810",
+      "DOI": "10.1371/journal.pone.0121279.s001",
+      "Version": "1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the paper and its S1 Dataset (doi:10.1371/journal.pone.0121279; doi:10.1371/journal.pone.0121279.s001)."
+}
