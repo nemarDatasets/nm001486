@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Real-Time State Estimation in a Flight Simulator Using fNIRS",
-  "description": "Raw continuous-wave fNIRS recordings from 19 participants performing a working-memory task in a flight simulator, collected to support real-time estimation of mental state. Each participant contributed one recording of roughly 28 to 31 minutes, acquired with a 16-channel forehead fNIR100 system at about 2 Hz and two wavelengths (730 and 850 nm). The data are a SNIRF/BIDS conversion of the PLOS ONE S1 Dataset.",
-  "methods_description": "Data were recorded with a Biopac fNIR100 continuous-wave spectrometer (16 channels, about 25 mm optode separation, 730 nm and 850 nm wavelengths, 2 Hz sampling) using COBI Studio. The original .nir files were converted to SNIRF as raw amplitude without signal processing.",
+  "description": "This dataset provides raw continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 19 participants performing a working-memory task in a flight simulator. Data were acquired with a 16-channel forehead fNIR100 system at about 2 Hz using two wavelengths (730 and 850 nm), and were converted to SNIRF in a BIDS-NIRS layout. The recordings support research on real-time estimation of mental workload and cognitive state in operational aviation settings.",
+  "methods_description": "Recordings were acquired with a Biopac fNIR100 continuous-wave spectrometer with 16 channels, about 25 mm optode separation, wavelengths of 730 nm and 850 nm, and a 2 Hz sampling rate, using COBI Studio. Each participant had a single recording of roughly 28 to 31 minutes. The raw .nir files were converted to SNIRF without signal processing.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -18,22 +18,21 @@
       "term": "fNIRS"
     },
     {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
       "term": "flight simulator"
     },
     {
       "term": "mental workload"
     },
     {
-      "term": "Memory, Short-Term",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008570"
+      "term": "working memory"
     },
     {
       "term": "real-time state estimation"
-    },
-    {
-      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -71,7 +70,8 @@
     ".json",
     ".md",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "14ab52d913db908cc423012ae420f26764df9bc92975465ca3fae899133111f7"
+  "source_hash": "337c80b31c49c8f0027377fb7f51c2f80f95f261d4bc99a69a4a654f68cad94b"
 }
